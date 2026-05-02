@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#fff9ec" />
+    <meta
+      name="description"
+      content="186 Days of Choosing You"
+    />
+    <title>186 Days of Choosing You</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="theme-harbor">
+    <svg class="bouquet-defs" width="0" height="0" aria-hidden="true" focusable="false">
+      <defs>
+        <!-- Real tulip bloom: warm yellow at petal bases → creamy white cup -->
+        <radialGradient id="tulipBloomGrad" cx="50%" cy="88%" r="72%">
+          <stop offset="0%" stop-color="#f2dea8" />
+          <stop offset="22%" stop-color="#faf1dc" />
+          <stop offset="48%" stop-color="#ffffff" />
+          <stop offset="100%" stop-color="#f5efe6" />
+        </radialGradient>
+        <linearGradient id="tulipRearGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#ebe6df" />
+          <stop offset="100%" stop-color="#ddd4ca" />
+        </linearGradient>
+        <linearGradient id="tulipLeafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" stop-color="#6fa06a" />
+          <stop offset="100%" stop-color="#4a7348" />
+        </linearGradient>
+      </defs>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <nav class="master-dash" aria-label="Main sections">
+      <div class="master-dash__inner">
+        <button
+          type="button"
+          class="master-dash__btn is-active"
+          data-master-nav="page-reasons"
+          aria-current="page"
+        >
+          186 Reasons
+        </button>
+        <span class="master-dash__sep" aria-hidden="true"></span>
+        <button
+          type="button"
+          class="master-dash__btn"
+          data-master-nav="page-highlights"
+          aria-label="12 Treasures to Signify December 12, 2025"
+        >
+          12 Treasures
+        </button>
+        <span class="master-dash__sep" aria-hidden="true"></span>
+        <button type="button" class="master-dash__btn" data-master-nav="page-promise">My Promise</button>
+      </div>
+    </nav>
+
+    <div id="loading" class="loading" aria-live="polite" aria-busy="true">
+      <div class="loading__inner">
+        <div class="tulip-spin" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="56" height="56" role="img">
+            <title>Loading</title>
+            <defs>
+              <linearGradient id="tulipGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#ffffff" />
+                <stop offset="100%" stop-color="#e8ecf3" />
+              </linearGradient>
+            </defs>
+            <ellipse cx="32" cy="54" rx="6" ry="3" fill="#eef1f6" opacity="0.9" />
+            <path d="M32 54 V28" stroke="#dfe6ef" stroke-width="2" stroke-linecap="round" />
+            <path
+              d="M32 28c-8-10-16-6-18 4-2 12 8 18 18 18s20-6 18-18c-2-10-10-14-18-4z"
+              fill="url(#tulipGrad)"
+              stroke="#f2f4f8"
+              stroke-width="0.5"
+            />
+            <path d="M32 28c8-10 16-6 18 4 2 12-8 18-18 18" fill="none" stroke="#f6f7fb" stroke-width="0.75" />
+          </svg>
+        </div>
+        <p class="loading__text">Preparing your harbor…</p>
+      </div>
+    </div>
+
+    <div class="petals" aria-hidden="true"></div>
+
+    <section id="page-reasons" class="master-page is-active" aria-label="186 Reasons" aria-hidden="false">
+      <header class="hero glass-panel">
+        <p class="hero__eyebrow">What you really mean to me</p>
+        <h1 class="hero__title">186 Days of Choosing You</h1>
+        <p class="hero__dates">October 28, 2025 – May 2, 2026, and Foreover</p>
+        <p class="hero__lead">
+          Thirty-one tulips stand in a vase—six petals per tulip. Tap a tulip, then a petal, then
+          you will understand how much I love you.
+        </p>
+      </header>
+
+      <main id="main">
+        <section class="vault" aria-labelledby="vault-heading">
+        <div class="vault__surface glass-panel">
+          <div class="vault__head">
+            <h2 id="vault-heading" class="vault__title">Vase &amp; tulips</h2>
+            <p class="vault__hint">
+              <strong>31 tulips</strong> sit in the vase—tap any bloom, then one of <strong>6 petals</strong> (six days). Tap
+              the petal again, and you'll see the world from my eyes.
+            </p>
+          </div>
+          <figure class="bouquet-scene">
+            <div class="bouquet-real">
+              <!-- Scene only; vase + water drawn after stems so stems sit “inside” glass -->
+              <svg
+                class="bouquet-real__svg bouquet-real__svg--scene"
+                viewBox="0 0 400 520"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <defs>
+                  <linearGradient id="vaseCeramic" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#e8e4dc" />
+                    <stop offset="22%" stop-color="#faf8f5" />
+                    <stop offset="50%" stop-color="#ffffff" />
+                    <stop offset="78%" stop-color="#f0ebe4" />
+                    <stop offset="100%" stop-color="#d9d3ca" />
+                  </linearGradient>
+                  <linearGradient id="vaseDepth" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="rgba(255,255,255,0.55)" />
+                    <stop offset="45%" stop-color="rgba(255,255,255,0.06)" />
+                    <stop offset="100%" stop-color="rgba(90,75,60,0.12)" />
+                  </linearGradient>
+                  <linearGradient id="waterNeutral" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="rgba(220,225,228,0.5)" />
+                    <stop offset="50%" stop-color="rgba(200,208,212,0.45)" />
+                    <stop offset="100%" stop-color="rgba(190,198,202,0.4)" />
+                  </linearGradient>
+                  <linearGradient id="rimNeutral" x1="0%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="#ffffff" />
+                    <stop offset="100%" stop-color="#cfc8be" />
+                  </linearGradient>
+                </defs>
+
+                <rect width="400" height="520" fill="#faf7f2" rx="8" />
+                <rect x="0" y="478" width="400" height="42" fill="#ebe6df" />
+                <line x1="0" y1="478" x2="400" y2="478" stroke="#d8d0c8" stroke-width="1" />
+                <ellipse cx="200" cy="472" rx="92" ry="15" fill="rgba(35,28,22,0.12)" />
+              </svg>
+
+              <!-- Full tulip artwork (stem + cup); vase SVG paints on top to hide submerged stem -->
+              <div
+                id="bouquet-base"
+                class="bouquet bouquet--under bouquet-real__under"
+                aria-hidden="true"
+              ></div>
+
+              <svg
+                class="bouquet-real__svg bouquet-real__svg--vase"
+                viewBox="0 0 400 520"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path
+                  id="vase-shape"
+                  d="M 118 298 
+                     C 118 276, 155 262, 200 258 
+                     C 245 262, 282 276, 282 298 
+                     L 288 338 
+                     C 296 395, 278 452, 200 478 
+                     C 122 452, 104 395, 112 338 
+                     Z"
+                  fill="url(#vaseCeramic)"
+                  fill-opacity="0.98"
+                />
+                <path
+                  d="M 118 298 
+                     C 118 276, 155 262, 200 258 
+                     C 245 262, 282 276, 282 298 
+                     L 288 338 
+                     C 296 395, 278 452, 200 478 
+                     C 122 452, 104 395, 112 338 
+                     Z"
+                  fill="url(#vaseDepth)"
+                  opacity="0.78"
+                />
+                <ellipse cx="200" cy="318" rx="70" ry="14" fill="rgba(165, 175, 168, 0.38)" />
+                <ellipse cx="200" cy="312" rx="76" ry="11" fill="url(#waterNeutral)" opacity="0.88" />
+                <ellipse cx="200" cy="314" rx="72" ry="5" fill="rgba(255,255,255,0.46)" />
+                <ellipse cx="200" cy="298" rx="84" ry="14" fill="none" stroke="url(#rimNeutral)" stroke-width="4.5" />
+                <ellipse cx="200" cy="296" rx="82" ry="10" fill="rgba(255,255,255,0.45)" />
+              </svg>
+
+              <div class="bouquet-real__cluster">
+                <div
+                  id="bouquet"
+                  class="bouquet bouquet--cluster"
+                  role="list"
+                  aria-label="Thirty-one tulips with stems gathered into the vase"
+                ></div>
+              </div>
+            </div>
+            <p class="bouquet-scene__tagline">
+              Gathered stem by stem—a quiet harbor of days, each one chosen with you.
+            </p>
+            <figcaption class="visually-hidden">
+              Thirty-one tulips in a vase; each bloom opens six petals for six days. Choose a bloom, then a petal, for
+              that day’s reason.
+            </figcaption>
+          </figure>
+        </div>
+        </section>
+      </main>
+
+      <footer class="site-colophon" role="contentinfo">
+        <p class="site-colophon__main">
+          Made with love and devotion by Gian Neilvin R. Garcia, for the love of his life, Kim Glesseth S.
+          Reyes-Garcia.
+        </p>
+        <p class="site-colophon__date"><time datetime="2026-05-02">May 2, 2026</time></p>
+      </footer>
+    </section>
+
+    <section id="page-highlights" class="master-page" aria-labelledby="highlights-heading" aria-hidden="true">
+      <div class="highlights-page glass-panel">
+        <div class="highlights-page__head">
+          <h2 id="highlights-heading" class="highlights-page__title">
+            12 Treasures to Signify December 12, 2025.
+          </h2>
+        </div>
+        <div class="highlights-grid">
+          <button type="button" class="highlights-grid__tile" data-highlight="1" aria-label="Open Love 1 highlight">
+            <img class="highlights-grid__img" alt="" loading="lazy" decoding="async" /><span class="highlights-grid__ph" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="highlights-grid__tile" data-highlight="2" aria-label="Open Love 2 highlight">
+            <img class="highlights-grid__img" alt="" loading="lazy" decoding="async" /><span class="highlights-grid__ph" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="highlights-grid__tile" data-highlight="3" aria-label="Open Love 3 highlight">
+            <img class="highlights-grid__img" alt="" loading="lazy" decoding="async" /><span class="highlights-grid__ph" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="highlights-grid__tile" data-highlight="4" aria-label="Open Love 4 highlight">
+            <img class="highlights-grid__img" alt="" loading="lazy" decoding="async" /><span class="highlights-grid__ph" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="highlights-grid__tile" data-highlight="5" aria-label="Open Love 5 highlight">
+            <img class="highlights-grid__img" alt="" loading="lazy" decoding="async" /><span class="highlights-grid__ph" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="highlights-grid__tile" data-highlight="6" aria-label="Open Love 6 highlight">
+            <img class="highlights-grid__img" alt="" loading="lazy" decoding="async" /><span class="highlights-grid__ph" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="highlights-grid__tile" data-highlight="7" aria-label="Open Love 7 highlight">
+            <img class="highlights-grid__img" alt="" loading="lazy" decoding="async" /><span class="highlights-grid__ph" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="highlights-grid__tile" data-highlight="8" aria-label="Open Love 8 highlight">
+            <img class="highlights-grid__img" alt="" loading="lazy" decoding="async" /><span class="highlights-grid__ph" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="highlights-grid__tile" data-highlight="9" aria-label="Open Love 9 highlight">
+            <img class="highlights-grid__img" alt="" loading="lazy" decoding="async" /><span class="highlights-grid__ph" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="highlights-grid__tile" data-highlight="10" aria-label="Open Love 10 highlight">
+            <img class="highlights-grid__img" alt="" loading="lazy" decoding="async" /><span class="highlights-grid__ph" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="highlights-grid__tile" data-highlight="11" aria-label="Open Love 11 highlight">
+            <img class="highlights-grid__img" alt="" loading="lazy" decoding="async" /><span class="highlights-grid__ph" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="highlights-grid__tile" data-highlight="12" aria-label="Open Love 12 highlight">
+            <img class="highlights-grid__img" alt="" loading="lazy" decoding="async" /><span class="highlights-grid__ph" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+
+      <footer class="site-colophon" role="contentinfo">
+        <p class="site-colophon__main">
+          Made with love and devotion by Gian Neilvin R. Garcia, for the love of his life, Kim Glesseth S.
+          Reyes-Garcia.
+        </p>
+        <p class="site-colophon__date"><time datetime="2026-05-02">May 2, 2026</time></p>
+      </footer>
+    </section>
+
+    <section id="page-promise" class="master-page" aria-labelledby="promise-heading" aria-hidden="true">
+      <div class="promise-page glass-panel glass-panel--letter">
+        <div class="promise-page__canvas">
+          <h2 id="promise-heading" class="promise-page__canvas-title">My Promise</h2>
+          <div class="promise-page__scroll" tabindex="0">
+            <div class="promise-page__paper">
+              <div class="promise-page__letter-body">
+                <p>
+                  Mahal ko,
+                </p>
+                <p>
+                  I have spent a lot of time lately just sitting in the quiet, looking back at the journey we’ve shared. Today marks 186 days since October 28, 2025; 186 mornings I’ve woken up knowing you were mine, and 186 nights I’ve gone to sleep grateful for that fact.
+                </p>
+                <p>
+                  I know things have felt heavy lately. I know you’re exhausted, and I know there are moments when the "us" we want feels like it’s behind a fog. But I want you to look at these flowers, these words, and see what I see. I don’t just see a difficult moment; I see a beautiful, unbreakable future. I see a life where we’ve moved past these growing pains and come out stronger, more certain, and more at peace than ever before.
+                  I am counting these days not because I’m keeping score, but because every single one of them is a treasure to me. And as much as these 186 days mean to me, they are just the beginning. I am looking forward to counting thousands more—to the days when the exhaustion is gone, to the days when we are just laughing again, and to all the quiet, ordinary moments in between.
+                </p>
+                <p>
+                  I am here to help us get healed to whatever feels broken. I am here to hold the weight when your arms are too tired. I will never stop choosing you, Mahal. And I'll start by choosing to change the things that hurt you and hurt what we have. No matter the situation, no matter the distance, and no matter how hard life is, I am yours, and I am staying.
+                </p>
+                <p>
+                  You are my greatest "yes," and I will spend the rest of my life proving it to you.
+                </p>
+                <p>
+                  Always, in all ways, and in forever,
+                </p>
+                <p>
+                  Neilvin.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer class="site-colophon" role="contentinfo">
+        <p class="site-colophon__main">
+          Made with love and devotion by Gian Neilvin R. Garcia, for the love of his life, Kim Glesseth S.
+          Reyes-Garcia.
+        </p>
+        <p class="site-colophon__date"><time datetime="2026-05-02">May 2, 2026</time></p>
+      </footer>
+    </section>
+
+    <div
+      id="tulip-bloom"
+      class="tulip-overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="tulip-bloom-title"
+      aria-hidden="true"
+      hidden
+    >
+      <div class="tulip-overlay__scrim" id="tulip-bloom-dismiss" tabindex="-1"></div>
+      <div class="tulip-overlay__stage">
+        <button type="button" class="tulip-overlay__close" id="tulip-bloom-close">Back to vase</button>
+        <div class="tulip-overlay__header">
+          <p class="tulip-overlay__title" id="tulip-bloom-title">Tulip</p>
+          <p class="tulip-overlay__range" id="tulip-bloom-range"></p>
+        </div>
+        <div class="tulip-overlay__fan-wrap">
+          <div id="tulip-fan" class="tulip-overlay__fan" role="list"></div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      id="reason-detail"
+      class="reason-overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="reason-detail-eyebrow"
+      aria-hidden="true"
+      hidden
+    >
+      <div class="reason-overlay__scrim" id="reason-detail-dismiss" tabindex="-1"></div>
+      <div class="reason-overlay__stage">
+        <button type="button" class="reason-overlay__close" id="reason-detail-close" aria-label="Close">
+          Close
+        </button>
+        <article class="reason-card" id="reason-detail-card" aria-live="polite">
+          <p class="reason-card__eyebrow" id="reason-detail-eyebrow">Day</p>
+          <p class="reason-card__text" id="reason-detail-text"></p>
+          <div class="reason-card__photo-wrap">
+            <img
+              class="reason-card__photo"
+              id="reason-detail-img"
+              src=""
+              alt=""
+              width="960"
+              height="720"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div
+      id="safe-harbor-dialog"
+      class="overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="safe-harbor-title"
+      aria-hidden="true"
+      hidden
+    >
+      <div class="overlay__scrim" id="safe-harbor-dismiss" tabindex="-1"></div>
+      <div class="overlay__panel glass-panel glass-panel--deep">
+        <h2 id="safe-harbor-title" class="visually-hidden">Safe Harbor</h2>
+        <div class="breathing" tabindex="-1">
+          <p class="overlay__message">
+            Take all the time you need to rest, Mahal. I am right here.<span class="overlay__signature"> — Neilvin</span>
+          </p>
+        </div>
+        <button type="button" class="overlay__close" id="safe-harbor-close">Close</button>
+      </div>
+    </div>
+
+    <div
+      id="highlight-lightbox"
+      class="highlight-lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="highlight-lightbox-eyebrow"
+      aria-hidden="true"
+      hidden
+    >
+      <div class="highlight-lightbox__scrim" id="highlight-lightbox-dismiss" tabindex="-1"></div>
+      <div class="highlight-lightbox__frame">
+        <button type="button" class="highlight-lightbox__close" id="highlight-lightbox-close" aria-label="Close highlight">
+          Close
+        </button>
+        <article class="highlight-card" aria-live="polite">
+          <p class="highlight-card__eyebrow" id="highlight-lightbox-eyebrow"></p>
+          <p class="highlight-card__caption" id="highlight-lightbox-caption"></p>
+          <div class="highlight-card__photo-wrap">
+            <img class="highlight-card__photo" id="highlight-lightbox-img" alt="" decoding="async" />
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <script src="js/reasons.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </body>
+</html>
